@@ -1,0 +1,10 @@
+{
+  "description": "Two-phase (Kociemba) Rubik's Cube solver. Zero dependencies; runs on Node 22+ via native TypeScript type stripping.",
+  "name": "rubiks-solver",
+  "private": true,
+  "scripts": {
+    "solve": "node main.ts"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
